@@ -1,6 +1,6 @@
 /* قبل الفجر — service worker: the page itself always comes from the network first (so updates arrive at once),
    pictures, icons and libraries are served from the cache. */
-const C='fajr-v40';
+const C='fajr-v41';
 const CORE=['./','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',
   './img/hero.webp','./img/hero0.webp','./img/hero1.webp','./img/hero2.webp','./img/hero3.webp','./img/hero4.webp','./img/hero5.webp','./img/hero6.webp','./img/hero7.webp',
   './img/jinn.webp','./img/bigjinn.webp','./img/king.webp','./img/campfire.webp','./img/drum.webp','./img/camel.webp','./img/camel_body.webp','./img/camel_head.webp','./img/camel_tail.webp',
