@@ -1,0 +1,22 @@
+{
+  "name": "قبل الفجر",
+  "short_name": "قبل الفجر",
+  "description": "لعبة جماعية من ٤ إلى ٨ لاعبين: احموا النار حتى الفجر واكتشفوا الخائن بينكم.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "/spy-game/fajr/",
+  "start_url": "/spy-game/fajr/?src=app",
+  "scope": "/spy-game/fajr/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0a0b16",
+  "theme_color": "#0d0907",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
